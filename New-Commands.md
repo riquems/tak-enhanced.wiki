@@ -1,4 +1,4 @@
-# `SelectBuilding <building>`
+# SelectBuilding \<building\>
 
 Select buildings from the building menu to build (like it is done by using the mouse).
 
@@ -6,7 +6,7 @@ Select buildings from the building menu to build (like it is done by using the m
 | --------- | :------------------- |
 | building  | any positive number |
 
-# `RotateBuilding <orientation>`
+# RotateBuilding \<orientation\>
 
 Use your mouse wheel to rotate buildings clockwise or counterclockwise, be aware you can only rotate them while they are being built.
 
@@ -14,7 +14,7 @@ Use your mouse wheel to rotate buildings clockwise or counterclockwise, be aware
 | ----------- | :----------------------------- |
 | orientation | Clockwise \| CounterClockwise |
 
-# `SetUnitStance <stance>`
+# SetUnitStance \<stance\>
 
 With this command you can set your unit stances via keyboard.
 
