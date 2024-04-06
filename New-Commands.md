@@ -1,4 +1,4 @@
-## SelectBuilding \<building\>
+## SelectBuilding <building>
 
 Select buildings from the building menu to build (like it is done by using the mouse).
 
