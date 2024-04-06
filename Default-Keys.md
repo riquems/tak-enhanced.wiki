@@ -1,5 +1,7 @@
+Default Keys
+
 | Command                         | Key Combinations               | When             |
-| ------------------------------- | ------------------------------ | ---------------- |
+| :------------------------------ | ------------------------------ | ---------------- |
 | SelectBuilding 1                | 1, Shift + 1, Ctrl + Shift + 1 | buildMenuIsOpen  |
 | SelectBuilding 2                | 2, Shift + 2, Ctrl + Shift + 2 | buildMenuIsOpen  |
 | SelectBuilding 3                | 3, Shift + 3, Ctrl + Shift + 3 | buildMenuIsOpen  |
